@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Experience the best coffee and fusion snacks in Bhubaneswar. Chai & Co. offers artisanal brews and premium Indian-fusion delicacies.">
-    <title>Chai & Co. | Best Coffee & Fusion Cafe in Bhubaneswar</title>
+    <meta name="description" content="Experience the best coffee and fusion snacks in Bhubaneswar. Chaiwala offers artisanal brews and premium Indian-fusion delicacies.">
+    <title>Chaiwala. | Best Coffee & Fusion Cafe in Bhubaneswar</title>
     
     <link rel="icon" type="image/x-icon" href="1c.jpg">
-    
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     
     <style>
@@ -45,7 +44,6 @@
         .nav-links a:hover { color: var(--primary); }
         .nav-tools { display: flex; align-items: center; gap: 1.5rem; }
 
-        /* 2. Hero Background - Updated to 1c.jpg */
         .hero {
             height: 100vh;
             background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
@@ -55,7 +53,7 @@
 
         .hero h1 { font-size: clamp(3rem, 8vw, 6rem); margin-bottom: 1rem; opacity: 0; transform: translateY(30px); animation: fadeInUp 1s forwards 0.5s; }
         .hero p { font-size: 1.2rem; max-width: 600px; margin-bottom: 2rem; font-style: italic; opacity: 0; animation: fadeInUp 1s forwards 0.8s; }
-        .btn { padding: 1rem 2.5rem; border: 1px solid var(--primary); background: transparent; color: white; text-decoration: none; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; transition: var(--transition); cursor: pointer; position: relative; overflow: hidden; }
+        .btn { padding: 1rem 2.5rem; border: 1px solid var(--primary); background: transparent; color: white; text-decoration: none; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; transition: var(--transition); cursor: pointer; display: inline-block; text-align: center; }
         .btn:hover { background: var(--primary); color: var(--bg-dark); }
 
         section { padding: 100px 10%; opacity: 0; transform: translateY(50px); transition: var(--transition); }
@@ -76,8 +74,12 @@
         .menu-card h3 { display: flex; justify-content: space-between; margin-bottom: 1rem; }
         .price { color: var(--primary); }
 
-        .booking-form { max-width: 600px; margin: 0 auto; display: grid; gap: 1rem; }
-        .booking-form input { padding: 1rem; background: var(--glass); border: 1px solid rgba(200, 161, 101, 0.2); color: var(--text-dark); border-radius: 4px; }
+        /* Experience Section Styles */
+        .experience-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .review-card { padding: 2.5rem; background: var(--glass); border-left: 3px solid var(--primary); border-radius: 4px; }
+        .stars { color: var(--primary); margin-bottom: 1rem; font-size: 1.2rem; }
+        .review-text { font-style: italic; margin-bottom: 1.5rem; font-size: 1.1rem; }
+        .customer-name { font-weight: 600; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; color: var(--primary); }
 
         .theme-toggle { background: none; border: none; cursor: pointer; color: var(--text-light); font-size: 1.2rem; }
         @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
@@ -92,20 +94,20 @@
 <body>
 
     <div id="loader">
-        <div class="loader-logo">CHAI & CO.</div>
+        <div class="loader-logo">CHAIWALA.</div>
     </div>
 
     <nav id="navbar">
-        <a href="#" class="brand">CHAI & CO.</a>
+        <a href="#" class="brand">CHAIWALA.</a>
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#menu">Menu</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#experience">Experience</a></li>
         </ul>
         <div class="nav-tools">
             <button class="theme-toggle" id="theme-btn" aria-label="Toggle Dark Mode">🌓</button>
-            <a href="#contact" class="btn" style="padding: 0.6rem 1.2rem; font-size: 0.7rem;">Book Table</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeeUbrL8GwhiLHOWiNx8C6FntrDaKRK4LQvLYUfNG71hd_2Qw/viewform?usp=header" target="_blank" class="btn" style="padding: 0.6rem 1.2rem; font-size: 0.7rem;">Book Table</a>
         </div>
     </nav>
 
@@ -113,7 +115,10 @@
         <span>ESTD 2024</span> 
         <h1>The Soul of the City</h1> 
         <p>Experience the finest artisanal brews and Indian-fusion delicacies in a sanctuary designed for the modern soul.</p>
-        <a href="#menu" class="btn">Explore Our Menu</a>
+        <div style="display: flex; gap: 1rem;">
+            <a href="#menu" class="btn">Explore Our Menu</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeeUbrL8GwhiLHOWiNx8C6FntrDaKRK4LQvLYUfNG71hd_2Qw/viewform?usp=header" target="_blank" class="btn" style="background: var(--primary); color: var(--bg-dark);">Reserve Now</a>
+        </div>
     </header>
 
     <section id="about">
@@ -123,7 +128,7 @@
         </div>
         <div class="about-grid">
             <div class="about-content">
-                <p>Rooted in the heart of Bhubaneswar, Chai & Co. began with a simple mission: to elevate the everyday ritual of tea and coffee. We blend local traditions with global standards, sourcing premium leaves and beans to create a unique flavor profile.</p>
+                <p>Rooted in the heart of Bhubaneswar, Chaiwala. began with a simple mission: to elevate the everyday ritual of tea and coffee. We blend local traditions with global standards, sourcing premium leaves and beans to create a unique flavor profile.</p>
                 <br>
                 <p>From our signature "Cutting" Chai to our specialty South Indian filter coffee, every serve is a testament to our heritage and our passion for quality.</p>
             </div>
@@ -139,8 +144,8 @@
 
         <div class="menu-filter">
             <button class="filter-btn active" onclick="filterMenu('all')">All</button>
-            <button class="filter-btn" onclick="coffee">Brews</button>
-            <button class="filter-btn" onclick="pastry">Eats</button>
+            <button class="filter-btn" onclick="filterMenu('coffee')">Brews</button>
+            <button class="filter-btn" onclick="filterMenu('pastry')">Eats</button>
         </div>
 
         <div class="menu-grid" id="menu-items">
@@ -165,10 +170,6 @@
                 <p>Steamed flattened rice topped with pomegranate and crunchy sev.</p>
             </div>
             <div class="menu-card" data-category="pastry">
-                <h3><span>Quinoa Bhel Salad</span> <span class="price">₹180</span></h3>
-                <p>A healthy, protein-packed twist on Mumbai’s favorite street chaat.</p>
-            </div>
-            <div class="menu-card" data-category="pastry">
                 <h3><span>Gulab Jamun Cheesecake</span> <span class="price">₹190</span></h3>
                 <p>Creamy fusion dessert featuring warm jamuns on a biscuit base.</p>
             </div>
@@ -177,37 +178,51 @@
                 <p>Soft tortillas filled with smoky paneer, pickled onions, and lime.</p>
             </div>
             <div class="menu-card" data-category="pastry">
-                <h3><span>Masala Mac & Cheese</span> <span class="price">₹280</span></h3>
-                <p>Gooey baked macaroni with a spicy, aromatic Indian twist.</p>
-            </div>
-            <div class="menu-card" data-category="pastry">
                 <h3><span>Butter Chicken Penne</span> <span class="price">₹340</span></h3>
                 <p>Tender chicken chunks tossed in a rich, creamy makhani sauce.</p>
             </div>
         </div>
     </section>
 
-    <section id="contact">
+    <section id="experience">
         <div class="section-title">
-            <span>Reservations</span>
-            <h2>Book A Table</h2>
+            <span>Guest Feedback</span>
+            <h2>Customer Experience</h2>
         </div>
-        <form class="booking-form" action="https://docs.google.com/forms/d/e/1FAIpQLSfXoaH9KuLgFvkyZzt8IOepFy-GxbfbHdM8HHbktdgtUYNljg/viewform?usp=publish-editor" method="POST">
-            <input type="text" name="entry.1" placeholder="Name (e.g. Marcos)" required>
-            <input type="tel" name="entry.2" placeholder="Phone (e.g. 8726297960)" required>
-            <button type="submit" class="btn" style="color: var(--text-dark); background: var(--primary); border: none;">Confirm Booking</button>
-        </form>
+        
+        <div class="experience-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"The Paneer Tikka Tacos are a game changer. Best ambiance in Bhubaneswar for a quiet evening coffee."</p>
+                <p class="customer-name">— Rohan Sharma</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Authentic 'Cutting' Chai that actually tastes like home. The modern decor makes it the perfect workspace."</p>
+                <p class="customer-name">— Ananya Dash</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"A fusion masterpiece. The Gulab Jamun Cheesecake is something you cannot miss!"</p>
+                <p class="customer-name">— Priyanshu Mohanty</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <p style="margin-bottom: 2rem; font-style: italic;">Want to experience it yourself?</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeeUbrL8GwhiLHOWiNx8C6FntrDaKRK4LQvLYUfNG71hd_2Qw/viewform?usp=header" target="_blank" class="btn" style="background: var(--primary); color: var(--bg-dark);">Book Your Table Now</a>
+        </div>
     </section>
 
     <footer>
-        <div class="brand" style="color: white; margin-bottom: 1rem;">CHAI & CO.</div>
+        <div class="brand" style="color: white; margin-bottom: 1rem;">CHAIWALA.</div>
         <p>Patia Square, DLF Cyber City Road, Bhubaneswar, Odisha</p>
         <div class="footer-socials">
             <a href="https://instagram.com/clienthandle">Instagram</a>
             <a href="https://facebook.com/clienthandle">Facebook</a>
             <a href="https://pinterest.com/clienthandle">Pinterest</a>
         </div>
-        <p style="font-size: 0.7rem; opacity: 0.5; margin-top: 2rem;">&copy; 2026 Chai & Co. All Rights Reserved.</p>
+        <p style="font-size: 0.7rem; opacity: 0.5; margin-top: 2rem;">&copy; 2026 Chaiwala. All Rights Reserved.</p>
     </footer>
 
     <script>
@@ -226,7 +241,7 @@
             }
         });
 
-        const observerOptions = { threshold: 0.2 };
+        const observerOptions = { threshold: 0.1 };
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -240,6 +255,7 @@
         function filterMenu(category) {
             const cards = document.querySelectorAll('.menu-card');
             const buttons = document.querySelectorAll('.filter-btn');
+            
             buttons.forEach(btn => btn.classList.remove('active'));
             if(event) event.target.classList.add('active');
             
@@ -260,12 +276,6 @@
             } else {
                 body.setAttribute('data-theme', 'dark');
             }
-        });
-
-        window.addEventListener('scroll', () => {
-            const scroll = window.pageYOffset;
-            const hero = document.querySelector('.hero');
-            hero.style.backgroundPositionY = (scroll * 0.5) + 'px';
         });
     </script>
 </body>
